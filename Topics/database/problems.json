@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T11:53:18.575Z",
+  "updatedAt": "2026-12-01T11:53:21.693Z",
   "problems": [
     {
       "frontendId": "175",
@@ -623,7 +623,7 @@
           "filename": "1251-average-selling-price.sql",
           "path": "1251-average-selling-price/1251-average-selling-price.sql",
           "sha": "4b30ad7b1e0bc1b947f2fc7968bf5139a3807624",
-          "lastSyncedAt": "2026-11-30T17:35:31.000Z"
+          "lastSyncedAt": "2026-12-01T11:53:21.693Z"
         }
       ]
     },
