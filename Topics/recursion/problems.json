@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-01T11:53:32.426Z",
+  "updatedAt": "2026-12-01T14:40:57.770Z",
   "problems": [
     {
       "frontendId": "2",
@@ -24,6 +24,26 @@
           "path": "0002-add-two-numbers/0002-add-two-numbers.c",
           "sha": "05f9bab0168bb3256791544010e31d5b43b53bd8",
           "lastSyncedAt": "2026-12-01T11:49:38.832Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "24",
+      "title": "Swap Nodes in Pairs",
+      "slug": "swap-nodes-in-pairs",
+      "problemName": "0024-swap-nodes-in-pairs",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/swap-nodes-in-pairs/",
+      "folderPath": "0024-swap-nodes-in-pairs/",
+      "readmePath": "0024-swap-nodes-in-pairs/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0024-swap-nodes-in-pairs.c",
+          "path": "0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.c",
+          "sha": "686cc03f078b8012db64ee7c4ad7d0e85442eca7",
+          "lastSyncedAt": "2026-12-01T14:40:57.770Z"
         }
       ]
     },
