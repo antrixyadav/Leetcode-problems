@@ -19,17 +19,16 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 99 | 73 | 26 | 0 |
+| 100 | 73 | 27 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 4 days | 40 |
+| 2 days | 4 days | 41 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-08 | 1 |
 | 2026-10-11 | 5 |
 | 2026-10-18 | 4 |
 | 2026-10-19 | 2 |
@@ -43,14 +42,15 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-11-14 | 5 |
 | 2026-11-18 | 1 |
 | 2026-11-30 | 1 |
+| 2026-12-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Database | 49 | 49% |
-| Array | 20 | 20% |
-| Two Pointers | 14 | 14% |
+| Array | 21 | 21% |
+| Two Pointers | 15 | 15% |
 | String | 13 | 13% |
 | Math | 11 | 11% |
 | Linked List | 10 | 10% |
@@ -63,7 +63,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 20 |
+| [Array](Topics/array/) | 21 |
 | [Backtracking](Topics/backtracking/) | 0 |
 | [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
@@ -76,6 +76,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Graph](Topics/graph/) | 0 |
+| [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 5 |
 | [Heap](Topics/heap/) | 0 |
 | [Interactive](Topics/interactive/) | 0 |
@@ -94,6 +95,6 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Stack](Topics/stack/) | 3 |
 | [String](Topics/string/) | 13 |
 | [String Matching](Topics/string-matching/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 14 |
+| [Two Pointers](Topics/two-pointers/) | 15 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
