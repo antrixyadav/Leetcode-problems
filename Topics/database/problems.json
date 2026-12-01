@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T11:50:37.976Z",
+  "updatedAt": "2026-12-01T11:50:49.744Z",
   "problems": [
     {
       "frontendId": "175",
@@ -343,7 +343,7 @@
           "filename": "0602-friend-requests-ii-who-has-the-most-friends.sql",
           "path": "0602-friend-requests-ii-who-has-the-most-friends/0602-friend-requests-ii-who-has-the-most-friends.sql",
           "sha": "9e21ddbb74a9e245523a7bdfc7956be046e8db3c",
-          "lastSyncedAt": "2026-11-30T17:32:33.507Z"
+          "lastSyncedAt": "2026-12-01T11:50:49.744Z"
         }
       ]
     },
