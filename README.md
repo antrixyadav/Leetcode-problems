@@ -19,7 +19,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 100 | 73 | 27 | 0 |
+| 102 | 74 | 28 | 0 |
 
 ## Activity
 
@@ -42,28 +42,28 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-11-14 | 5 |
 | 2026-11-18 | 1 |
 | 2026-11-30 | 1 |
-| 2026-12-01 | 1 |
+| 2026-12-01 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 49 | 49% |
-| Array | 21 | 21% |
+| Database | 49 | 48% |
+| Array | 22 | 22% |
 | Two Pointers | 15 | 15% |
 | String | 13 | 13% |
+| Linked List | 11 | 11% |
 | Math | 11 | 11% |
-| Linked List | 10 | 10% |
 | Binary Search | 9 | 9% |
-| Hash Table | 5 | 5% |
+| Hash Table | 6 | 6% |
 | Counting | 4 | 4% |
-| Recursion | 3 | 3% |
+| Recursion | 4 | 4% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 21 |
+| [Array](Topics/array/) | 22 |
 | [Backtracking](Topics/backtracking/) | 0 |
 | [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
@@ -73,23 +73,23 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Counting](Topics/counting/) | 4 |
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Database](Topics/database/) | 49 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
+| [divide-and-conquer](Topics/divide-and-conquer/) | 0 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Graph](Topics/graph/) | 0 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 5 |
+| [Hash Table](Topics/hash-table/) | 6 |
 | [Heap](Topics/heap/) | 0 |
 | [Interactive](Topics/interactive/) | 0 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 10 |
+| [Linked List](Topics/linked-list/) | 11 |
 | [Math](Topics/math/) | 11 |
 | [Matrix](Topics/matrix/) | 0 |
-| [Memoization](Topics/memoization/) | 1 |
+| [memoization](Topics/memoization/) | 0 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Queue](Topics/queue/) | 1 |
-| [Recursion](Topics/recursion/) | 3 |
+| [Recursion](Topics/recursion/) | 4 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sorting](Topics/sorting/) | 2 |
 | [Stack](Topics/stack/) | 3 |
