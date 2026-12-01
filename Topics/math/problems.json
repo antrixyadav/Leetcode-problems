@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T11:53:45.214Z",
+  "updatedAt": "2026-12-01T11:54:33.881Z",
   "problems": [
     {
       "frontendId": "2",
@@ -183,7 +183,7 @@
           "filename": "0263-ugly-number.java",
           "path": "0263-ugly-number/0263-ugly-number.java",
           "sha": "97f83a5f8f38a32980a848f4b7f4144f2b9ffd05",
-          "lastSyncedAt": "2026-11-30T17:36:57.549Z"
+          "lastSyncedAt": "2026-12-01T11:54:33.881Z"
         }
       ]
     },
