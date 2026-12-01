@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T11:53:32.426Z",
+  "updatedAt": "2026-12-01T11:53:37.607Z",
   "problems": [
     {
       "frontendId": "2",
@@ -163,7 +163,7 @@
           "filename": "1290-convert-binary-number-in-a-linked-list-to-integer.c",
           "path": "1290-convert-binary-number-in-a-linked-list-to-integer/1290-convert-binary-number-in-a-linked-list-to-integer.c",
           "sha": "fa55c917c72843865ba6879a271a58c28eb1d492",
-          "lastSyncedAt": "2026-11-30T17:35:45.440Z"
+          "lastSyncedAt": "2026-12-01T11:53:37.607Z"
         }
       ]
     },
