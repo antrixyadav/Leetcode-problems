@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-01T11:49:38.832Z",
+  "updatedAt": "2026-12-01T11:53:32.426Z",
   "problems": [
     {
       "frontendId": "2",
@@ -43,7 +43,7 @@
           "filename": "0203-remove-linked-list-elements.c",
           "path": "0203-remove-linked-list-elements/0203-remove-linked-list-elements.c",
           "sha": "b1ffc0959e4d410de43dfd62339810689671418e",
-          "lastSyncedAt": "2026-11-30T17:35:41.585Z"
+          "lastSyncedAt": "2026-12-01T11:53:32.426Z"
         }
       ]
     },
