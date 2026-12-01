@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-11-30T17:37:06.013Z",
+  "updatedAt": "2026-12-01T11:31:26.235Z",
   "problems": [
     {
       "frontendId": "169",
@@ -23,7 +23,7 @@
           "filename": "0169-majority-element.cpp",
           "path": "0169-majority-element/0169-majority-element.cpp",
           "sha": "f84926591bed068c8b37596820c04f2a182f64b3",
-          "lastSyncedAt": "2026-11-30T17:31:43.959Z"
+          "lastSyncedAt": "2026-12-01T11:31:26.235Z"
         }
       ]
     },
