@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T15:42:10.390Z",
+  "updatedAt": "2026-12-11T16:25:09.657Z",
   "problems": [
     {
       "frontendId": "11",
@@ -324,6 +324,26 @@
           "path": "2130-maximum-twin-sum-of-a-linked-list/2130-maximum-twin-sum-of-a-linked-list.c",
           "sha": "de91a4fdda709736a358b7598f7365bab176159e",
           "lastSyncedAt": "2026-12-01T11:52:37.523Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2149",
+      "title": "Rearrange Array Elements by Sign",
+      "slug": "rearrange-array-elements-by-sign",
+      "problemName": "2149-rearrange-array-elements-by-sign",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+      "folderPath": "2149-rearrange-array-elements-by-sign/",
+      "readmePath": "2149-rearrange-array-elements-by-sign/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "2149-rearrange-array-elements-by-sign.c",
+          "path": "2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.c",
+          "sha": "9f30fbc724e3fcb1fa70bb972410d45f63b41880",
+          "lastSyncedAt": "2026-12-11T16:25:09.657Z"
         }
       ]
     }
