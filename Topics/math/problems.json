@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T11:55:01.705Z",
+  "updatedAt": "2026-12-13T12:13:03.955Z",
   "problems": [
     {
       "frontendId": "2",
@@ -184,6 +184,26 @@
           "path": "0263-ugly-number/0263-ugly-number.java",
           "sha": "97f83a5f8f38a32980a848f4b7f4144f2b9ffd05",
           "lastSyncedAt": "2026-12-01T11:54:33.881Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "268",
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "problemName": "0268-missing-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+      "folderPath": "0268-missing-number/",
+      "readmePath": "0268-missing-number/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0268-missing-number.c",
+          "path": "0268-missing-number/0268-missing-number.c",
+          "sha": "27089adaeea09d19e9fa594f1537fa885b43d29a",
+          "lastSyncedAt": "2026-12-13T12:13:03.955Z"
         }
       ]
     },
