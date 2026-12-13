@@ -19,7 +19,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 107 | 76 | 31 | 0 |
+| 108 | 76 | 32 | 0 |
 
 ## Activity
 
@@ -42,20 +42,20 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-01 | 3 |
 | 2026-12-06 | 1 |
 | 2026-12-11 | 2 |
-| 2026-12-13 | 2 |
+| 2026-12-13 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 49 | 46% |
+| Database | 49 | 45% |
 | Array | 26 | 24% |
 | Two Pointers | 17 | 16% |
 | Math | 13 | 12% |
 | String | 13 | 12% |
+| Linked List | 12 | 11% |
 | Binary Search | 11 | 10% |
-| Linked List | 11 | 10% |
-| Hash Table | 7 | 7% |
+| Hash Table | 7 | 6% |
 | Counting | 4 | 4% |
 | Recursion | 4 | 4% |
 
@@ -83,7 +83,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Heap](Topics/heap/) | 0 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 11 |
+| [Linked List](Topics/linked-list/) | 12 |
 | [Math](Topics/math/) | 13 |
 | [Matrix](Topics/matrix/) | 0 |
 | [Memoization](Topics/memoization/) | 1 |
