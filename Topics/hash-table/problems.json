@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T12:46:11.199Z",
+  "updatedAt": "2026-12-13T12:13:03.955Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "0169-majority-element/0169-majority-element.cpp",
           "sha": "f84926591bed068c8b37596820c04f2a182f64b3",
           "lastSyncedAt": "2026-12-01T11:48:51.636Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "268",
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "problemName": "0268-missing-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+      "folderPath": "0268-missing-number/",
+      "readmePath": "0268-missing-number/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0268-missing-number.c",
+          "path": "0268-missing-number/0268-missing-number.c",
+          "sha": "27089adaeea09d19e9fa594f1537fa885b43d29a",
+          "lastSyncedAt": "2026-12-13T12:13:03.955Z"
         }
       ]
     },
