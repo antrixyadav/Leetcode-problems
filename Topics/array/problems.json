@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T12:13:03.955Z",
+  "updatedAt": "2026-12-13T12:47:02.355Z",
   "problems": [
     {
       "frontendId": "1",
@@ -284,6 +284,26 @@
           "path": "0189-rotate-array/0189-rotate-array.c",
           "sha": "12ecef509550d3c378bbca85d1c7e769ae982458",
           "lastSyncedAt": "2026-12-01T11:49:16.473Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "204",
+      "title": "Count Primes",
+      "slug": "count-primes",
+      "problemName": "0204-count-primes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-primes/",
+      "folderPath": "0204-count-primes/",
+      "readmePath": "0204-count-primes/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0204-count-primes.c",
+          "path": "0204-count-primes/0204-count-primes.c",
+          "sha": "2ea97359d7433fe0b0d3b40c3b233e70199927e1",
+          "lastSyncedAt": "2026-12-13T12:47:02.355Z"
         }
       ]
     },
