@@ -19,7 +19,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 106 | 76 | 30 | 0 |
+| 107 | 76 | 31 | 0 |
 
 ## Activity
 
@@ -42,17 +42,17 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-01 | 3 |
 | 2026-12-06 | 1 |
 | 2026-12-11 | 2 |
-| 2026-12-13 | 1 |
+| 2026-12-13 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Database | 49 | 46% |
-| Array | 25 | 24% |
+| Array | 26 | 24% |
 | Two Pointers | 17 | 16% |
+| Math | 13 | 12% |
 | String | 13 | 12% |
-| Math | 12 | 11% |
 | Binary Search | 11 | 10% |
 | Linked List | 11 | 10% |
 | Hash Table | 7 | 7% |
@@ -63,7 +63,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 25 |
+| [Array](Topics/array/) | 26 |
 | [Backtracking](Topics/backtracking/) | 0 |
 | [Binary Search](Topics/binary-search/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
@@ -76,6 +76,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Database](Topics/database/) | 49 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
+| [Enumeration](Topics/enumeration/) | 1 |
 | [Graph](Topics/graph/) | 0 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 7 |
@@ -83,15 +84,19 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 11 |
-| [Math](Topics/math/) | 12 |
+| [Math](Topics/math/) | 13 |
 | [Matrix](Topics/matrix/) | 0 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
+| [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
+| [Primality Test](Topics/primality-test/) | 1 |
+| [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 4 |
+| [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 3 |
 | [Sorting](Topics/sorting/) | 4 |
 | [Stack](Topics/stack/) | 3 |
