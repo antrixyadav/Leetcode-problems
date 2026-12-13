@@ -19,19 +19,16 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 102 | 74 | 28 | 0 |
+| 106 | 76 | 30 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 4 days | 41 |
+| 1 days | 4 days | 44 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-11 | 5 |
-| 2026-10-18 | 4 |
-| 2026-10-19 | 2 |
 | 2026-10-21 | 7 |
 | 2026-10-22 | 1 |
 | 2026-10-23 | 1 |
@@ -43,19 +40,22 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-11-18 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-01 | 3 |
+| 2026-12-06 | 1 |
+| 2026-12-11 | 2 |
+| 2026-12-13 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 49 | 48% |
-| Array | 22 | 22% |
-| Two Pointers | 15 | 15% |
-| String | 13 | 13% |
-| Linked List | 11 | 11% |
-| Math | 11 | 11% |
-| Binary Search | 9 | 9% |
-| Hash Table | 6 | 6% |
+| Database | 49 | 46% |
+| Array | 25 | 24% |
+| Two Pointers | 17 | 16% |
+| String | 13 | 12% |
+| Math | 12 | 11% |
+| Binary Search | 11 | 10% |
+| Linked List | 11 | 10% |
+| Hash Table | 7 | 7% |
 | Counting | 4 | 4% |
 | Recursion | 4 | 4% |
 
@@ -63,38 +63,40 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 22 |
+| [Array](Topics/array/) | 25 |
 | [Backtracking](Topics/backtracking/) | 0 |
-| [Binary Search](Topics/binary-search/) | 9 |
+| [Binary Search](Topics/binary-search/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 1 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
+| [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 4 |
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Database](Topics/database/) | 49 |
-| [divide-and-conquer](Topics/divide-and-conquer/) | 0 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Graph](Topics/graph/) | 0 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 6 |
+| [Hash Table](Topics/hash-table/) | 7 |
 | [Heap](Topics/heap/) | 0 |
-| [Interactive](Topics/interactive/) | 0 |
+| [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 11 |
-| [Math](Topics/math/) | 11 |
+| [Math](Topics/math/) | 12 |
 | [Matrix](Topics/matrix/) | 0 |
-| [memoization](Topics/memoization/) | 0 |
+| [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Queue](Topics/queue/) | 1 |
+| [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 4 |
-| [Simulation](Topics/simulation/) | 2 |
-| [Sorting](Topics/sorting/) | 2 |
+| [Simulation](Topics/simulation/) | 3 |
+| [Sorting](Topics/sorting/) | 4 |
 | [Stack](Topics/stack/) | 3 |
 | [String](Topics/string/) | 13 |
 | [String Matching](Topics/string-matching/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 15 |
+| [Two Pointers](Topics/two-pointers/) | 17 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
