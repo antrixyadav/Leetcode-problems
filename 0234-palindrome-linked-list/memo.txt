@@ -1,0 +1,22 @@
+bool isPalindrome(struct ListNode* head) {
+    struct ListNode* temp=head;
+    int i=0,rev=0,sum=0;
+    while(temp->next != NULL)
+        i++;
+    temp=head;
+    while(temp->next != NULL)
+    {
+        sum+=pow(10,i)*temp->val;
+        i--;
+    }
+    while(sum>0)
+    {
+        int d=sum%10;
+        rev=d+ rev*10;
+        sum/=10;
+    }
+    if(rev==sum)
+        return true;
+    else
+        return false;
+}
