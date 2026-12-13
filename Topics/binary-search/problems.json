@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-06T15:30:39.272Z",
+  "updatedAt": "2026-12-13T12:13:03.955Z",
   "problems": [
     {
       "frontendId": "33",
@@ -124,6 +124,26 @@
           "path": "0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.c",
           "sha": "316d6a05a922594040616661801f99faaabe4b99",
           "lastSyncedAt": "2026-12-01T11:49:54.368Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "268",
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "problemName": "0268-missing-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+      "folderPath": "0268-missing-number/",
+      "readmePath": "0268-missing-number/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0268-missing-number.c",
+          "path": "0268-missing-number/0268-missing-number.c",
+          "sha": "27089adaeea09d19e9fa594f1537fa885b43d29a",
+          "lastSyncedAt": "2026-12-13T12:13:03.955Z"
         }
       ]
     },
