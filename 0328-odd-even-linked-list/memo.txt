@@ -1,0 +1,22 @@
+struct ListNode* oddEvenList(struct ListNode* head) {
+    struct ListNode* temp=head;
+    if(head == NULL || head->next == NULL)
+        return head;
+    int i=1;
+    while(temp->next != NULL)
+    {
+        if(i%2==1)
+            temp->val=temp->next->next->val;
+        temp=temp->next;
+        i+=2;
+    }
+    temp=head;
+    while(temp->next != NULL)
+    {
+        if(i%2==0)
+            temp->val=temp->next->next->val;
+        temp=temp->next;
+        i+=2;
+    }
+    return head;
+}
