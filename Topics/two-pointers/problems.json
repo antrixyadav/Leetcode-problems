@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-13T13:44:01.620Z",
+  "updatedAt": "2026-12-14T12:33:01.729Z",
   "problems": [
     {
       "frontendId": "11",
@@ -324,6 +324,26 @@
           "path": "1768-merge-strings-alternately/1768-merge-strings-alternately.c",
           "sha": "812a6dc5b5f471c91a2fa2100e1e184624f05399",
           "lastSyncedAt": "2026-12-01T11:50:41.165Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2095",
+      "title": "Delete the Middle Node of a Linked List",
+      "slug": "delete-the-middle-node-of-a-linked-list",
+      "problemName": "2095-delete-the-middle-node-of-a-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/",
+      "folderPath": "2095-delete-the-middle-node-of-a-linked-list/",
+      "readmePath": "2095-delete-the-middle-node-of-a-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "2095-delete-the-middle-node-of-a-linked-list.c",
+          "path": "2095-delete-the-middle-node-of-a-linked-list/2095-delete-the-middle-node-of-a-linked-list.c",
+          "sha": "aecda9318a1617c4d62b2b8809973b80883a2a89",
+          "lastSyncedAt": "2026-12-14T12:33:01.729Z"
         }
       ]
     },
