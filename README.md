@@ -19,17 +19,16 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 109 | 77 | 32 | 0 |
+| 110 | 77 | 33 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 4 days | 44 |
+| 2 days | 4 days | 45 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-21 | 7 |
 | 2026-10-22 | 1 |
 | 2026-10-23 | 1 |
 | 2026-10-25 | 3 |
@@ -43,6 +42,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-06 | 1 |
 | 2026-12-11 | 2 |
 | 2026-12-13 | 4 |
+| 2026-12-14 | 1 |
 
 ## Top Tags
 
@@ -50,8 +50,8 @@ All solutions submitted here are tested and accepted on LeetCode.
 | --- | ---: | ---: |
 | Database | 49 | 45% |
 | Array | 26 | 24% |
-| Two Pointers | 18 | 17% |
-| Linked List | 13 | 12% |
+| Two Pointers | 19 | 17% |
+| Linked List | 14 | 13% |
 | Math | 13 | 12% |
 | String | 13 | 12% |
 | Binary Search | 11 | 10% |
@@ -83,7 +83,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Heap](Topics/heap/) | 0 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 13 |
+| [Linked List](Topics/linked-list/) | 14 |
 | [Math](Topics/math/) | 13 |
 | [Matrix](Topics/matrix/) | 0 |
 | [Memoization](Topics/memoization/) | 1 |
@@ -102,6 +102,6 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Stack](Topics/stack/) | 4 |
 | [String](Topics/string/) | 13 |
 | [String Matching](Topics/string-matching/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 18 |
+| [Two Pointers](Topics/two-pointers/) | 19 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
