@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "radix-sort",
+    "name": "Radix Sort",
+    "tagId": "61061"
+  },
+  "updatedAt": "2026-12-15T14:22:50.233Z",
+  "problems": [
+    {
+      "frontendId": "164",
+      "title": "Maximum Gap",
+      "slug": "maximum-gap",
+      "problemName": "0164-maximum-gap",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-gap/",
+      "folderPath": "0164-maximum-gap/",
+      "readmePath": "0164-maximum-gap/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0164-maximum-gap.c",
+          "path": "0164-maximum-gap/0164-maximum-gap.c",
+          "sha": "3b26dd1d78cfcfbd443afcdd1cdb6fba3eee5238",
+          "lastSyncedAt": "2026-12-15T14:22:50.233Z"
+        }
+      ]
+    }
+  ]
+}
