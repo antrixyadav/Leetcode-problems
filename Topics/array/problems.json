@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T12:47:02.355Z",
+  "updatedAt": "2026-12-15T14:22:50.233Z",
   "problems": [
     {
       "frontendId": "1",
@@ -244,6 +244,26 @@
           "path": "0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.c",
           "sha": "316d6a05a922594040616661801f99faaabe4b99",
           "lastSyncedAt": "2026-12-01T11:49:54.368Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "164",
+      "title": "Maximum Gap",
+      "slug": "maximum-gap",
+      "problemName": "0164-maximum-gap",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-gap/",
+      "folderPath": "0164-maximum-gap/",
+      "readmePath": "0164-maximum-gap/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0164-maximum-gap.c",
+          "path": "0164-maximum-gap/0164-maximum-gap.c",
+          "sha": "3b26dd1d78cfcfbd443afcdd1cdb6fba3eee5238",
+          "lastSyncedAt": "2026-12-15T14:22:50.233Z"
         }
       ]
     },
