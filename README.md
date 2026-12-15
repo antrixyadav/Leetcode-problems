@@ -19,17 +19,16 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 110 | 77 | 33 | 0 |
+| 112 | 78 | 34 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 4 days | 45 |
+| 3 days | 4 days | 46 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-22 | 1 |
 | 2026-10-23 | 1 |
 | 2026-10-25 | 3 |
 | 2026-10-31 | 3 |
@@ -42,28 +41,29 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-06 | 1 |
 | 2026-12-11 | 2 |
 | 2026-12-13 | 4 |
-| 2026-12-14 | 1 |
+| 2026-12-14 | 2 |
+| 2026-12-15 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 49 | 45% |
-| Array | 26 | 24% |
-| Two Pointers | 19 | 17% |
-| Linked List | 14 | 13% |
+| Database | 49 | 44% |
+| Array | 27 | 24% |
+| Two Pointers | 20 | 18% |
+| Linked List | 15 | 13% |
 | Math | 13 | 12% |
 | String | 13 | 12% |
 | Binary Search | 11 | 10% |
-| Hash Table | 7 | 6% |
-| Recursion | 5 | 5% |
-| Counting | 4 | 4% |
+| Hash Table | 8 | 7% |
+| Recursion | 5 | 4% |
+| Sorting | 5 | 4% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 26 |
+| [Array](Topics/array/) | 27 |
 | [Backtracking](Topics/backtracking/) | 0 |
 | [Binary Search](Topics/binary-search/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
@@ -71,6 +71,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
+| [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Counting](Topics/counting/) | 4 |
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Database](Topics/database/) | 49 |
@@ -79,29 +80,31 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Graph](Topics/graph/) | 0 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 7 |
+| [Hash Table](Topics/hash-table/) | 8 |
 | [Heap](Topics/heap/) | 0 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 14 |
+| [Linked List](Topics/linked-list/) | 15 |
 | [Math](Topics/math/) | 13 |
 | [Matrix](Topics/matrix/) | 0 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
+| [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
+| [Radix Sort](Topics/radix-sort/) | 1 |
 | [Recursion](Topics/recursion/) | 5 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 3 |
-| [Sorting](Topics/sorting/) | 4 |
+| [Sorting](Topics/sorting/) | 5 |
 | [Stack](Topics/stack/) | 4 |
 | [String](Topics/string/) | 13 |
 | [String Matching](Topics/string-matching/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 19 |
+| [Two Pointers](Topics/two-pointers/) | 20 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
