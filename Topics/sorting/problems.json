@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-13T12:13:03.955Z",
+  "updatedAt": "2026-12-15T14:22:50.233Z",
   "problems": [
     {
       "frontendId": "75",
@@ -44,6 +44,26 @@
           "path": "0088-merge-sorted-array/0088-merge-sorted-array.c",
           "sha": "5213a6bdd1584054770dd329d0e79351e1f70e63",
           "lastSyncedAt": "2026-12-01T11:52:12.328Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "164",
+      "title": "Maximum Gap",
+      "slug": "maximum-gap",
+      "problemName": "0164-maximum-gap",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-gap/",
+      "folderPath": "0164-maximum-gap/",
+      "readmePath": "0164-maximum-gap/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0164-maximum-gap.c",
+          "path": "0164-maximum-gap/0164-maximum-gap.c",
+          "sha": "3b26dd1d78cfcfbd443afcdd1cdb6fba3eee5238",
+          "lastSyncedAt": "2026-12-15T14:22:50.233Z"
         }
       ]
     },
