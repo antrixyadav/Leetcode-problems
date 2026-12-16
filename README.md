@@ -19,17 +19,16 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 112 | 78 | 34 | 0 |
+| 113 | 78 | 35 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 4 days | 46 |
+| 4 days | 4 days | 47 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-23 | 1 |
 | 2026-10-25 | 3 |
 | 2026-10-31 | 3 |
 | 2026-11-01 | 4 |
@@ -43,13 +42,14 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-13 | 4 |
 | 2026-12-14 | 2 |
 | 2026-12-15 | 1 |
+| 2026-12-16 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 49 | 44% |
-| Array | 27 | 24% |
+| Database | 49 | 43% |
+| Array | 28 | 25% |
 | Two Pointers | 20 | 18% |
 | Linked List | 15 | 13% |
 | Math | 13 | 12% |
@@ -63,7 +63,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 27 |
+| [Array](Topics/array/) | 29 |
 | [Backtracking](Topics/backtracking/) | 0 |
 | [Binary Search](Topics/binary-search/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
@@ -76,7 +76,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Database](Topics/database/) | 49 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 2 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Graph](Topics/graph/) | 0 |
 | [Greedy](Topics/greedy/) | 1 |
