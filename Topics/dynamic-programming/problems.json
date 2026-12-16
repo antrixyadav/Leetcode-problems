@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T11:51:25.728Z",
+  "updatedAt": "2026-12-16T11:21:36.121Z",
   "problems": [
     {
       "frontendId": "70",
@@ -24,6 +24,26 @@
           "path": "0070-climbing-stairs/0070-climbing-stairs.c",
           "sha": "a40ce032cc43922b8efc6ecbddfb20367c11340a",
           "lastSyncedAt": "2026-12-01T11:49:44.362Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "152",
+      "title": "Maximum Product Subarray",
+      "slug": "maximum-product-subarray",
+      "problemName": "0152-maximum-product-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-subarray/",
+      "folderPath": "0152-maximum-product-subarray/",
+      "readmePath": "0152-maximum-product-subarray/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0152-maximum-product-subarray.c",
+          "path": "0152-maximum-product-subarray/0152-maximum-product-subarray.c",
+          "sha": "148aaeb9ceefb07c695a74083f5fcedcb019da29",
+          "lastSyncedAt": "2026-12-16T11:21:36.121Z"
         }
       ]
     },
