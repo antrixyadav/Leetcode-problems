@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T11:21:36.121Z",
+  "updatedAt": "2026-12-19T10:50:59.579Z",
   "problems": [
     {
       "frontendId": "1",
@@ -224,6 +224,26 @@
           "path": "0136-single-number/0136-single-number.c",
           "sha": "f6bb776d8dd7f94c1e742f05692b804b61eb3f7c",
           "lastSyncedAt": "2026-12-01T11:49:11.251Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "137",
+      "title": "Single Number II",
+      "slug": "single-number-ii",
+      "problemName": "0137-single-number-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number-ii/",
+      "folderPath": "0137-single-number-ii/",
+      "readmePath": "0137-single-number-ii/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0137-single-number-ii.c",
+          "path": "0137-single-number-ii/0137-single-number-ii.c",
+          "sha": "5f49113f9b211da430a2bb0d92d802d983bb5c19",
+          "lastSyncedAt": "2026-12-19T10:50:59.579Z"
         }
       ]
     },
