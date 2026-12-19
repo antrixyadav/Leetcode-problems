@@ -19,7 +19,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 115 | 80 | 35 | 0 |
+| 118 | 82 | 36 | 0 |
 
 ## Activity
 
@@ -42,32 +42,32 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-14 | 2 |
 | 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
-| 2026-12-19 | 2 |
+| 2026-12-19 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 49 | 43% |
-| Array | 28 | 24% |
+| Database | 49 | 42% |
+| Array | 30 | 25% |
 | Two Pointers | 20 | 17% |
 | Linked List | 15 | 13% |
-| Math | 14 | 12% |
+| Math | 15 | 13% |
 | String | 13 | 11% |
-| Binary Search | 11 | 10% |
+| Binary Search | 11 | 9% |
 | Hash Table | 8 | 7% |
-| Recursion | 6 | 5% |
-| Sorting | 5 | 4% |
+| Recursion | 7 | 6% |
+| Bit Manipulation | 5 | 4% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 29 |
+| [Array](Topics/array/) | 31 |
 | [Backtracking](Topics/backtracking/) | 0 |
 | [Binary Search](Topics/binary-search/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 4 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
@@ -76,7 +76,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Database](Topics/database/) | 49 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 3 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 4 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Graph](Topics/graph/) | 0 |
 | [Greedy](Topics/greedy/) | 1 |
@@ -85,9 +85,9 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 15 |
-| [Math](Topics/math/) | 14 |
+| [Math](Topics/math/) | 15 |
 | [Matrix](Topics/matrix/) | 0 |
-| [Memoization](Topics/memoization/) | 1 |
+| [Memoization](Topics/memoization/) | 2 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
@@ -98,7 +98,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Queue](Topics/queue/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
-| [Recursion](Topics/recursion/) | 6 |
+| [Recursion](Topics/recursion/) | 7 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 3 |
 | [Sorting](Topics/sorting/) | 5 |
