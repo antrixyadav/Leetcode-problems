@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T10:50:59.579Z",
+  "updatedAt": "2026-12-19T18:01:03.360Z",
   "problems": [
     {
       "frontendId": "1",
@@ -564,6 +564,26 @@
           "path": "1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.c",
           "sha": "81908101cd044fa3521df66122c8fe7e1d44b84b",
           "lastSyncedAt": "2026-12-01T11:54:36.831Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1752",
+      "title": "Check if Array Is Sorted and Rotated",
+      "slug": "check-if-array-is-sorted-and-rotated",
+      "problemName": "1752-check-if-array-is-sorted-and-rotated",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/",
+      "folderPath": "1752-check-if-array-is-sorted-and-rotated/",
+      "readmePath": "1752-check-if-array-is-sorted-and-rotated/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "1752-check-if-array-is-sorted-and-rotated.c",
+          "path": "1752-check-if-array-is-sorted-and-rotated/1752-check-if-array-is-sorted-and-rotated.c",
+          "sha": "bc6b4649e387956ae2329d22ae901635cb3c4f95",
+          "lastSyncedAt": "2026-12-19T18:01:03.360Z"
         }
       ]
     },
