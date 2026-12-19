@@ -19,17 +19,16 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 113 | 78 | 35 | 0 |
+| 114 | 79 | 35 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 4 days | 47 |
+| 1 days | 4 days | 48 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-25 | 3 |
 | 2026-10-31 | 3 |
 | 2026-11-01 | 4 |
 | 2026-11-06 | 2 |
@@ -43,6 +42,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-14 | 2 |
 | 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
+| 2026-12-19 | 1 |
 
 ## Top Tags
 
@@ -52,8 +52,8 @@ All solutions submitted here are tested and accepted on LeetCode.
 | Array | 28 | 25% |
 | Two Pointers | 20 | 18% |
 | Linked List | 15 | 13% |
-| Math | 13 | 12% |
-| String | 13 | 12% |
+| Math | 13 | 11% |
+| String | 13 | 11% |
 | Binary Search | 11 | 10% |
 | Hash Table | 8 | 7% |
 | Recursion | 5 | 4% |
@@ -67,7 +67,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Backtracking](Topics/backtracking/) | 0 |
 | [Binary Search](Topics/binary-search/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
@@ -75,7 +75,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Counting](Topics/counting/) | 4 |
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Database](Topics/database/) | 49 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Graph](Topics/graph/) | 0 |
