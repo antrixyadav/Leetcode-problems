@@ -19,7 +19,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 114 | 79 | 35 | 0 |
+| 115 | 80 | 35 | 0 |
 
 ## Activity
 
@@ -42,21 +42,21 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-14 | 2 |
 | 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
-| 2026-12-19 | 1 |
+| 2026-12-19 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Database | 49 | 43% |
-| Array | 28 | 25% |
-| Two Pointers | 20 | 18% |
+| Array | 28 | 24% |
+| Two Pointers | 20 | 17% |
 | Linked List | 15 | 13% |
-| Math | 13 | 11% |
+| Math | 14 | 12% |
 | String | 13 | 11% |
 | Binary Search | 11 | 10% |
 | Hash Table | 8 | 7% |
-| Recursion | 5 | 4% |
+| Recursion | 6 | 5% |
 | Sorting | 5 | 4% |
 
 ## Topics
@@ -67,7 +67,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Backtracking](Topics/backtracking/) | 0 |
 | [Binary Search](Topics/binary-search/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 4 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
@@ -85,7 +85,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 15 |
-| [Math](Topics/math/) | 13 |
+| [Math](Topics/math/) | 14 |
 | [Matrix](Topics/matrix/) | 0 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
@@ -98,7 +98,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Queue](Topics/queue/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
-| [Recursion](Topics/recursion/) | 5 |
+| [Recursion](Topics/recursion/) | 6 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 3 |
 | [Sorting](Topics/sorting/) | 5 |
