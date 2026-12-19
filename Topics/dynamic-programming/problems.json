@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-16T11:21:36.121Z",
+  "updatedAt": "2026-12-19T18:17:20.472Z",
   "problems": [
     {
       "frontendId": "70",
@@ -64,6 +64,26 @@
           "path": "0392-is-subsequence/0392-is-subsequence.c",
           "sha": "2aef2147f9c6fbac5f0f432b3d950376a649f5cc",
           "lastSyncedAt": "2026-12-01T11:51:25.728Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "509",
+      "title": "Fibonacci Number",
+      "slug": "fibonacci-number",
+      "problemName": "0509-fibonacci-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fibonacci-number/",
+      "folderPath": "0509-fibonacci-number/",
+      "readmePath": "0509-fibonacci-number/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0509-fibonacci-number.c",
+          "path": "0509-fibonacci-number/0509-fibonacci-number.c",
+          "sha": "5fcc8e7c5e50c0b2d712d132fee3434110218d78",
+          "lastSyncedAt": "2026-12-19T18:17:20.472Z"
         }
       ]
     }
