@@ -5,7 +5,7 @@
     "name": "Pigeonhole Principle",
     "tagId": "87235"
   },
-  "updatedAt": "2026-12-21T10:46:21.642Z",
+  "updatedAt": "2026-12-21T11:31:44.000Z",
   "problems": [
     {
       "frontendId": "164",
@@ -43,7 +43,7 @@
           "filename": "0287-find-the-duplicate-number.c",
           "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.c",
           "sha": "2e3c75707c644f6f4abff11bcf85f0fe4f2d66b3",
-          "lastSyncedAt": "2026-12-21T10:46:03.662Z"
+          "lastSyncedAt": "2026-12-21T11:31:44.000Z"
         }
       ]
     }
