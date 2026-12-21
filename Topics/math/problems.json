@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T11:38:36.574Z",
+  "updatedAt": "2026-12-21T11:38:48.047Z",
   "problems": [
     {
       "frontendId": "2",
@@ -303,7 +303,7 @@
           "filename": "1290-convert-binary-number-in-a-linked-list-to-integer.c",
           "path": "1290-convert-binary-number-in-a-linked-list-to-integer/1290-convert-binary-number-in-a-linked-list-to-integer.c",
           "sha": "fa55c917c72843865ba6879a271a58c28eb1d492",
-          "lastSyncedAt": "2026-12-21T10:53:29.122Z"
+          "lastSyncedAt": "2026-12-21T11:38:48.047Z"
         }
       ]
     },
