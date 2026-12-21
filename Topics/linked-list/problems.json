@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-14T13:20:28.513Z",
+  "updatedAt": "2026-12-21T10:46:38.779Z",
   "problems": [
     {
       "frontendId": "2",
@@ -64,6 +64,26 @@
           "path": "0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.c",
           "sha": "686cc03f078b8012db64ee7c4ad7d0e85442eca7",
           "lastSyncedAt": "2026-12-01T14:40:57.770Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "61",
+      "title": "Rotate List",
+      "slug": "rotate-list",
+      "problemName": "0061-rotate-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-list/",
+      "folderPath": "0061-rotate-list/",
+      "readmePath": "0061-rotate-list/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0061-rotate-list.c",
+          "path": "0061-rotate-list/0061-rotate-list.c",
+          "sha": "edce46e50f8a3b711ee8e1e7bc2461b12d4f453f",
+          "lastSyncedAt": "2026-12-21T10:46:38.779Z"
         }
       ]
     },
