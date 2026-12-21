@@ -1,0 +1,14 @@
+#include <math.h>
+int smallestDivisor(int* nums, int numsSize, int threshold) {
+    int sum=0,n=0;
+    for(int i=0; i<numsSize; i++)
+    {
+        sum=0;
+        for( int j=0; j<numsSize; j++)
+            sum+= ceil((double)nums[j] / nums[i]);
+        n=nums[i];
+        if(sum <= threshold)
+            return n;
+    }
+    return -1;
+}
