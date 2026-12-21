@@ -19,7 +19,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 126 | 85 | 41 | 0 |
+| 127 | 86 | 41 | 0 |
 
 ## Activity
 
@@ -42,14 +42,14 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-15 | 2 |
 | 2026-12-16 | 1 |
 | 2026-12-19 | 8 |
-| 2026-12-21 | 2 |
+| 2026-12-21 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Database | 49 | 39% |
-| Array | 34 | 27% |
+| Array | 35 | 28% |
 | Two Pointers | 22 | 17% |
 | Linked List | 16 | 13% |
 | Math | 16 | 13% |
@@ -63,7 +63,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 34 |
+| [Array](Topics/array/) | 35 |
 | [Backtracking](Topics/backtracking/) | 0 |
 | [Binary Search](Topics/binary-search/) | 15 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
@@ -77,7 +77,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Database](Topics/database/) | 49 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 4 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 5 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Graph](Topics/graph/) | 0 |
