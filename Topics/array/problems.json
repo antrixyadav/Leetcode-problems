@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T11:39:48.669Z",
+  "updatedAt": "2026-12-21T11:39:54.017Z",
   "problems": [
     {
       "frontendId": "1",
@@ -683,7 +683,7 @@
           "filename": "3978-unique-middle-element.c",
           "path": "3978-unique-middle-element/3978-unique-middle-element.c",
           "sha": "83e8287e518649e9723b40a88214cedb2d72d9c2",
-          "lastSyncedAt": "2026-12-21T10:54:42.532Z"
+          "lastSyncedAt": "2026-12-21T11:39:54.017Z"
         }
       ]
     }
