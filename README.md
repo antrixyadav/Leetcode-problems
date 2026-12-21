@@ -19,13 +19,13 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 118 | 82 | 36 | 0 |
+| 124 | 85 | 39 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 4 days | 48 |
+| 0 days | 4 days | 48 |
 
 | Date | Problems |
 | --- | ---: |
@@ -35,41 +35,42 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-11-14 | 5 |
 | 2026-11-18 | 1 |
 | 2026-11-30 | 1 |
-| 2026-12-01 | 3 |
+| 2026-12-01 | 4 |
 | 2026-12-06 | 1 |
 | 2026-12-11 | 2 |
 | 2026-12-13 | 4 |
-| 2026-12-14 | 2 |
-| 2026-12-15 | 1 |
+| 2026-12-14 | 3 |
+| 2026-12-15 | 2 |
 | 2026-12-16 | 1 |
-| 2026-12-19 | 5 |
+| 2026-12-19 | 8 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 49 | 42% |
-| Array | 30 | 25% |
-| Two Pointers | 20 | 17% |
-| Linked List | 15 | 13% |
-| Math | 15 | 13% |
-| String | 13 | 11% |
-| Binary Search | 11 | 9% |
-| Hash Table | 8 | 7% |
+| Database | 49 | 40% |
+| Array | 32 | 26% |
+| Two Pointers | 22 | 18% |
+| Linked List | 16 | 13% |
+| Math | 16 | 13% |
+| String | 16 | 13% |
+| Binary Search | 13 | 10% |
+| Hash Table | 9 | 7% |
 | Recursion | 7 | 6% |
-| Bit Manipulation | 5 | 4% |
+| Bit Manipulation | 6 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 31 |
+| [Array](Topics/array/) | 32 |
 | [Backtracking](Topics/backtracking/) | 0 |
-| [Binary Search](Topics/binary-search/) | 11 |
+| [Binary Search](Topics/binary-search/) | 13 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 5 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 6 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
+| [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Counting](Topics/counting/) | 4 |
@@ -78,20 +79,21 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 4 |
 | [Enumeration](Topics/enumeration/) | 1 |
+| [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Graph](Topics/graph/) | 0 |
-| [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 8 |
+| [Greedy](Topics/greedy/) | 2 |
+| [Hash Table](Topics/hash-table/) | 9 |
 | [Heap](Topics/heap/) | 0 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 15 |
-| [Math](Topics/math/) | 15 |
-| [Matrix](Topics/matrix/) | 0 |
+| [Linked List](Topics/linked-list/) | 16 |
+| [Math](Topics/math/) | 16 |
+| [Matrix](Topics/matrix/) | 1 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
-| [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
+| [Pigeonhole Principle](Topics/pigeonhole-principle/) | 2 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
@@ -101,10 +103,10 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Recursion](Topics/recursion/) | 7 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 3 |
-| [Sorting](Topics/sorting/) | 5 |
-| [Stack](Topics/stack/) | 4 |
-| [String](Topics/string/) | 13 |
+| [Sorting](Topics/sorting/) | 6 |
+| [Stack](Topics/stack/) | 5 |
+| [String](Topics/string/) | 16 |
 | [String Matching](Topics/string-matching/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 20 |
+| [Two Pointers](Topics/two-pointers/) | 22 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
