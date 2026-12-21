@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-21T11:32:44.017Z",
+  "updatedAt": "2026-12-21T11:33:51.086Z",
   "problems": [
     {
       "frontendId": "2",
@@ -63,7 +63,7 @@
           "filename": "0024-swap-nodes-in-pairs.c",
           "path": "0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.c",
           "sha": "686cc03f078b8012db64ee7c4ad7d0e85442eca7",
-          "lastSyncedAt": "2026-12-21T10:48:20.381Z"
+          "lastSyncedAt": "2026-12-21T11:33:51.086Z"
         }
       ]
     },
