@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-21T11:32:48.326Z",
+  "updatedAt": "2026-12-21T11:33:09.390Z",
   "problems": [
     {
       "frontendId": "2",
@@ -243,7 +243,7 @@
           "filename": "0268-missing-number.c",
           "path": "0268-missing-number/0268-missing-number.c",
           "sha": "27089adaeea09d19e9fa594f1537fa885b43d29a",
-          "lastSyncedAt": "2026-12-21T10:47:36.845Z"
+          "lastSyncedAt": "2026-12-21T11:33:09.390Z"
         }
       ]
     },
