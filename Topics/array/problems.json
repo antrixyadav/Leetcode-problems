@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T10:48:25.902Z",
+  "updatedAt": "2026-12-21T10:48:36.287Z",
   "problems": [
     {
       "frontendId": "1",
@@ -144,6 +144,26 @@
           "path": "0035-search-insert-position/0035-search-insert-position.c",
           "sha": "bb741aa332e1cb874eb8aebe37ebdc870a622fb9",
           "lastSyncedAt": "2026-12-01T11:49:05.602Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "74",
+      "title": "Search a 2D Matrix",
+      "slug": "search-a-2d-matrix",
+      "problemName": "0074-search-a-2d-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix/",
+      "folderPath": "0074-search-a-2d-matrix/",
+      "readmePath": "0074-search-a-2d-matrix/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0074-search-a-2d-matrix.c",
+          "path": "0074-search-a-2d-matrix/0074-search-a-2d-matrix.c",
+          "sha": "06d00f5b8e4330fe9d0c6571d292c10788bdb362",
+          "lastSyncedAt": "2026-12-21T10:48:36.287Z"
         }
       ]
     },
