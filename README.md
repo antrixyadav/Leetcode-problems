@@ -19,17 +19,16 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 124 | 85 | 39 | 0 |
+| 126 | 85 | 41 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 4 days | 48 |
+| 1 days | 4 days | 49 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-31 | 3 |
 | 2026-11-01 | 4 |
 | 2026-11-06 | 2 |
 | 2026-11-14 | 5 |
@@ -43,18 +42,19 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-15 | 2 |
 | 2026-12-16 | 1 |
 | 2026-12-19 | 8 |
+| 2026-12-21 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 49 | 40% |
-| Array | 32 | 26% |
-| Two Pointers | 22 | 18% |
+| Database | 49 | 39% |
+| Array | 34 | 27% |
+| Two Pointers | 22 | 17% |
 | Linked List | 16 | 13% |
 | Math | 16 | 13% |
 | String | 16 | 13% |
-| Binary Search | 13 | 10% |
+| Binary Search | 15 | 12% |
 | Hash Table | 9 | 7% |
 | Recursion | 7 | 6% |
 | Bit Manipulation | 6 | 5% |
@@ -63,9 +63,9 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 32 |
+| [Array](Topics/array/) | 34 |
 | [Backtracking](Topics/backtracking/) | 0 |
-| [Binary Search](Topics/binary-search/) | 13 |
+| [Binary Search](Topics/binary-search/) | 15 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 6 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
