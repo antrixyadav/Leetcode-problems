@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T11:35:24.811Z",
+  "updatedAt": "2026-12-21T11:35:30.927Z",
   "problems": [
     {
       "frontendId": "1",
@@ -123,7 +123,7 @@
           "filename": "0034-find-first-and-last-position-of-element-in-sorted-array.c",
           "path": "0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.c",
           "sha": "a509f40e2f6f4f2463cebf1580ba28a8d8e61151",
-          "lastSyncedAt": "2026-12-21T10:50:12.804Z"
+          "lastSyncedAt": "2026-12-21T11:35:30.927Z"
         }
       ]
     },
