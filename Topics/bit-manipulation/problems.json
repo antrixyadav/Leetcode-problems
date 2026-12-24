@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-21T11:34:40.525Z",
+  "updatedAt": "2026-12-24T05:26:30.118Z",
   "problems": [
     {
       "frontendId": "136",
@@ -124,6 +124,26 @@
           "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.c",
           "sha": "2e3c75707c644f6f4abff11bcf85f0fe4f2d66b3",
           "lastSyncedAt": "2026-12-21T11:31:44.000Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2220",
+      "title": "Minimum Bit Flips to Convert Number",
+      "slug": "minimum-bit-flips-to-convert-number",
+      "problemName": "2220-minimum-bit-flips-to-convert-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-bit-flips-to-convert-number/",
+      "folderPath": "2220-minimum-bit-flips-to-convert-number/",
+      "readmePath": "2220-minimum-bit-flips-to-convert-number/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "2220-minimum-bit-flips-to-convert-number.c",
+          "path": "2220-minimum-bit-flips-to-convert-number/2220-minimum-bit-flips-to-convert-number.c",
+          "sha": "27104990192bc5e38f8cc9126100a9b94ea57bc4",
+          "lastSyncedAt": "2026-12-24T05:26:30.118Z"
         }
       ]
     }
