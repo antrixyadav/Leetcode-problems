@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-25T03:53:42.094Z",
+  "updatedAt": "2026-12-25T03:53:57.174Z",
   "problems": [
     {
       "frontendId": "33",
@@ -324,6 +324,26 @@
           "path": "1283-find-the-smallest-divisor-given-a-threshold/1283-find-the-smallest-divisor-given-a-threshold.c",
           "sha": "a3974f379116a1cff1b8ed21cdfeb2749499b49b",
           "lastSyncedAt": "2026-12-21T11:30:43.603Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1539",
+      "title": "Kth Missing Positive Number",
+      "slug": "kth-missing-positive-number",
+      "problemName": "1539-kth-missing-positive-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-missing-positive-number/",
+      "folderPath": "1539-kth-missing-positive-number/",
+      "readmePath": "1539-kth-missing-positive-number/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "1539-kth-missing-positive-number.c",
+          "path": "1539-kth-missing-positive-number/1539-kth-missing-positive-number.c",
+          "sha": "cc5442669a1565f6d2eea5428d6cc0225a24028c",
+          "lastSyncedAt": "2026-12-25T03:53:57.174Z"
         }
       ]
     }
