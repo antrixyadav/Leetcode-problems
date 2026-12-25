@@ -19,7 +19,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 130 | 88 | 42 | 0 |
+| 132 | 89 | 43 | 0 |
 
 ## Activity
 
@@ -39,8 +39,8 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-15 | 2 |
 | 2026-12-16 | 1 |
 | 2026-12-19 | 8 |
-| 2026-12-21 | 3 |
-| 2026-12-22 | 1 |
+| 2026-12-21 | 4 |
+| 2026-12-22 | 2 |
 | 2026-12-24 | 1 |
 | 2026-12-25 | 1 |
 
@@ -48,10 +48,10 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 49 | 38% |
-| Array | 37 | 28% |
+| Database | 49 | 37% |
+| Array | 39 | 30% |
 | Two Pointers | 22 | 17% |
-| Binary Search | 16 | 12% |
+| Binary Search | 17 | 13% |
 | Linked List | 16 | 12% |
 | Math | 16 | 12% |
 | String | 16 | 12% |
@@ -63,9 +63,9 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 37 |
+| [Array](Topics/array/) | 39 |
 | [Backtracking](Topics/backtracking/) | 0 |
-| [Binary Search](Topics/binary-search/) | 16 |
+| [Binary Search](Topics/binary-search/) | 17 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -94,7 +94,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 2 |
-| [Prefix Sum](Topics/prefix-sum/) | 2 |
+| [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 1 |
