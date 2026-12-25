@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-25T04:03:01.016Z",
+  "updatedAt": "2026-12-25T04:03:08.700Z",
   "problems": [
     {
       "frontendId": "234",
@@ -63,7 +63,7 @@
           "filename": "1475-final-prices-with-a-special-discount-in-a-shop.c",
           "path": "1475-final-prices-with-a-special-discount-in-a-shop/1475-final-prices-with-a-special-discount-in-a-shop.c",
           "sha": "7c28ac90cb7db361ad99cd47615b670c5c92140d",
-          "lastSyncedAt": "2026-12-21T11:39:38.724Z"
+          "lastSyncedAt": "2026-12-25T04:03:08.700Z"
         }
       ]
     },
