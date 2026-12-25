@@ -5,8 +5,28 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-25T03:53:23.315Z",
+  "updatedAt": "2026-12-25T03:53:37.601Z",
   "problems": [
+    {
+      "frontendId": "238",
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "problemName": "0238-product-of-array-except-self",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/",
+      "folderPath": "0238-product-of-array-except-self/",
+      "readmePath": "0238-product-of-array-except-self/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0238-product-of-array-except-self.c",
+          "path": "0238-product-of-array-except-self/0238-product-of-array-except-self.c",
+          "sha": "7e53df069c75e3e4b06ecd86232fea2951ab8979",
+          "lastSyncedAt": "2026-12-25T03:53:37.601Z"
+        }
+      ]
+    },
     {
       "frontendId": "1423",
       "title": "Maximum Points You Can Obtain from Cards",
