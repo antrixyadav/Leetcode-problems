@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-25T03:53:23.315Z",
+  "updatedAt": "2026-12-25T03:53:37.601Z",
   "problems": [
     {
       "frontendId": "1",
@@ -404,6 +404,26 @@
           "path": "0204-count-primes/0204-count-primes.c",
           "sha": "2ea97359d7433fe0b0d3b40c3b233e70199927e1",
           "lastSyncedAt": "2026-12-21T11:32:48.326Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "238",
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "problemName": "0238-product-of-array-except-self",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/",
+      "folderPath": "0238-product-of-array-except-self/",
+      "readmePath": "0238-product-of-array-except-self/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0238-product-of-array-except-self.c",
+          "path": "0238-product-of-array-except-self/0238-product-of-array-except-self.c",
+          "sha": "7e53df069c75e3e4b06ecd86232fea2951ab8979",
+          "lastSyncedAt": "2026-12-25T03:53:37.601Z"
         }
       ]
     },
