@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-25T03:53:49.296Z",
+  "updatedAt": "2026-12-25T03:53:57.174Z",
   "problems": [
     {
       "frontendId": "1",
@@ -704,6 +704,26 @@
           "path": "1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.c",
           "sha": "81908101cd044fa3521df66122c8fe7e1d44b84b",
           "lastSyncedAt": "2026-12-21T11:39:48.669Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1539",
+      "title": "Kth Missing Positive Number",
+      "slug": "kth-missing-positive-number",
+      "problemName": "1539-kth-missing-positive-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-missing-positive-number/",
+      "folderPath": "1539-kth-missing-positive-number/",
+      "readmePath": "1539-kth-missing-positive-number/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "1539-kth-missing-positive-number.c",
+          "path": "1539-kth-missing-positive-number/1539-kth-missing-positive-number.c",
+          "sha": "cc5442669a1565f6d2eea5428d6cc0225a24028c",
+          "lastSyncedAt": "2026-12-25T03:53:57.174Z"
         }
       ]
     },
