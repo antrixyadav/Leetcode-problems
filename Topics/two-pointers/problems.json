@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-25T04:00:07.941Z",
+  "updatedAt": "2026-12-25T04:00:16.978Z",
   "problems": [
     {
       "frontendId": "11",
@@ -103,7 +103,7 @@
           "filename": "0028-find-the-index-of-the-first-occurrence-in-a-string.c",
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.c",
           "sha": "193d856659aaaea9dda1c968986f010393e26785",
-          "lastSyncedAt": "2026-12-21T11:36:52.787Z"
+          "lastSyncedAt": "2026-12-25T04:00:16.978Z"
         }
       ]
     },
