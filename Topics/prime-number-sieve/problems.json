@@ -5,7 +5,7 @@
     "name": "Prime Number Sieve",
     "tagId": "122049"
   },
-  "updatedAt": "2026-12-21T11:32:48.326Z",
+  "updatedAt": "2026-12-25T03:56:12.462Z",
   "problems": [
     {
       "frontendId": "204",
@@ -23,7 +23,7 @@
           "filename": "0204-count-primes.c",
           "path": "0204-count-primes/0204-count-primes.c",
           "sha": "2ea97359d7433fe0b0d3b40c3b233e70199927e1",
-          "lastSyncedAt": "2026-12-21T11:32:48.326Z"
+          "lastSyncedAt": "2026-12-25T03:56:12.462Z"
         }
       ]
     }
