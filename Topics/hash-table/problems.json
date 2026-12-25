@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-25T04:02:35.720Z",
+  "updatedAt": "2026-12-25T04:02:53.236Z",
   "problems": [
     {
       "frontendId": "1",
@@ -183,7 +183,7 @@
           "filename": "0817-linked-list-components.c",
           "path": "0817-linked-list-components/0817-linked-list-components.c",
           "sha": "b2fcc271bd39bb03a8de7e44c68634dc88958bb4",
-          "lastSyncedAt": "2026-12-21T11:39:23.092Z"
+          "lastSyncedAt": "2026-12-25T04:02:53.236Z"
         }
       ]
     }
