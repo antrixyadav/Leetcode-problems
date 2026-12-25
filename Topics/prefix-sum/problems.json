@@ -5,8 +5,28 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-21T11:39:48.669Z",
+  "updatedAt": "2026-12-25T03:51:19.454Z",
   "problems": [
+    {
+      "frontendId": "1423",
+      "title": "Maximum Points You Can Obtain from Cards",
+      "slug": "maximum-points-you-can-obtain-from-cards",
+      "problemName": "1423-maximum-points-you-can-obtain-from-cards",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/",
+      "folderPath": "1423-maximum-points-you-can-obtain-from-cards/",
+      "readmePath": "1423-maximum-points-you-can-obtain-from-cards/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "1423-maximum-points-you-can-obtain-from-cards.c",
+          "path": "1423-maximum-points-you-can-obtain-from-cards/1423-maximum-points-you-can-obtain-from-cards.c",
+          "sha": "28b0dade001ee22520e977add004c08d2f51899e",
+          "lastSyncedAt": "2026-12-25T03:51:19.454Z"
+        }
+      ]
+    },
     {
       "frontendId": "1480",
       "title": "Running Sum of 1d Array",
