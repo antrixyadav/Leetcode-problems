@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-25T04:03:49.046Z",
+  "updatedAt": "2026-12-25T04:03:51.895Z",
   "problems": [
     {
       "frontendId": "175",
@@ -743,7 +743,7 @@
           "filename": "1527-patients-with-a-condition.sql",
           "path": "1527-patients-with-a-condition/1527-patients-with-a-condition.sql",
           "sha": "9685950a9aa38e819361aeb48c629e702c1fa441",
-          "lastSyncedAt": "2026-12-21T11:40:21.735Z"
+          "lastSyncedAt": "2026-12-25T04:03:51.895Z"
         }
       ]
     },
