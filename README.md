@@ -19,18 +19,16 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 128 | 87 | 41 | 0 |
+| 130 | 88 | 42 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 4 days | 50 |
+| 2 days | 4 days | 52 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-06 | 2 |
-| 2026-11-14 | 5 |
 | 2026-11-18 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-01 | 4 |
@@ -43,31 +41,33 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-19 | 8 |
 | 2026-12-21 | 3 |
 | 2026-12-22 | 1 |
+| 2026-12-24 | 1 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Database | 49 | 38% |
-| Array | 36 | 28% |
+| Array | 37 | 28% |
 | Two Pointers | 22 | 17% |
-| Binary Search | 16 | 13% |
-| Linked List | 16 | 13% |
-| Math | 16 | 13% |
-| String | 16 | 13% |
+| Binary Search | 16 | 12% |
+| Linked List | 16 | 12% |
+| Math | 16 | 12% |
+| String | 16 | 12% |
 | Hash Table | 9 | 7% |
+| Bit Manipulation | 7 | 5% |
 | Recursion | 7 | 5% |
-| Bit Manipulation | 6 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 36 |
+| [Array](Topics/array/) | 37 |
 | [Backtracking](Topics/backtracking/) | 0 |
 | [Binary Search](Topics/binary-search/) | 16 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 6 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
@@ -94,7 +94,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 2 |
-| [Prefix Sum](Topics/prefix-sum/) | 1 |
+| [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 1 |
@@ -103,6 +103,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Recursion](Topics/recursion/) | 7 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 3 |
+| [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 6 |
 | [Stack](Topics/stack/) | 5 |
 | [String](Topics/string/) | 16 |
