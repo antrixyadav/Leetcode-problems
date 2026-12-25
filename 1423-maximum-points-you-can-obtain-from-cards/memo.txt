@@ -1,0 +1,14 @@
+int sum=0,max=0;
+    for(int i=0; i<cardPointsSize-k+1; i++)
+    {
+        int m=i,sum=0;
+        while(m!= (k+i))
+        {
+            sum+=cardPoints[m];
+            m++;
+        }
+        if(sum > max)
+            max=sum;
+    }
+    return max; mene puri array mai window sum laga diya tha iss question mai
+mistake
