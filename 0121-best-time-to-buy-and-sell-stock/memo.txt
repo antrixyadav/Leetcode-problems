@@ -1,0 +1,14 @@
+int maxProfit(int* prices, int pricesSize) {
+    int p=0,diff=0,max=0;
+    for(int i=0;i<pricesSize; i++)
+    {
+        diff=0;
+        for(int j=i+1;j<pricesSize; j++)
+        {
+            diff=prices[j]-prices[i];
+            if(diff >max)
+                max=diff;
+        }
+    }
+    return max;
+} optimize
