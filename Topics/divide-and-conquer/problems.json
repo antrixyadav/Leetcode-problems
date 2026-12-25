@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-21T11:34:19.300Z",
+  "updatedAt": "2026-12-25T03:55:02.995Z",
   "problems": [
     {
       "frontendId": "169",
@@ -43,7 +43,7 @@
           "filename": "0191-number-of-1-bits.c",
           "path": "0191-number-of-1-bits/0191-number-of-1-bits.c",
           "sha": "72d7d3de19ab3ae9574639e894b8d72d277e941e",
-          "lastSyncedAt": "2026-12-21T11:31:34.166Z"
+          "lastSyncedAt": "2026-12-25T03:55:02.995Z"
         }
       ]
     }
