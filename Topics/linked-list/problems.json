@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-25T03:58:17.580Z",
+  "updatedAt": "2026-12-25T03:58:22.186Z",
   "problems": [
     {
       "frontendId": "2",
@@ -23,7 +23,7 @@
           "filename": "0002-add-two-numbers.c",
           "path": "0002-add-two-numbers/0002-add-two-numbers.c",
           "sha": "05f9bab0168bb3256791544010e31d5b43b53bd8",
-          "lastSyncedAt": "2026-12-21T11:35:08.382Z"
+          "lastSyncedAt": "2026-12-25T03:58:22.186Z"
         }
       ]
     },
