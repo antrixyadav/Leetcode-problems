@@ -19,7 +19,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 134 | 90 | 44 | 0 |
+| 135 | 90 | 45 | 0 |
 
 ## Activity
 
@@ -42,20 +42,20 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-22 | 2 |
 | 2026-12-24 | 1 |
 | 2026-12-25 | 1 |
-| 2026-12-26 | 2 |
+| 2026-12-26 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 49 | 37% |
+| Database | 49 | 36% |
 | Array | 40 | 30% |
 | Two Pointers | 22 | 16% |
 | Binary Search | 18 | 13% |
-| String | 17 | 13% |
+| String | 18 | 13% |
 | Linked List | 16 | 12% |
 | Math | 16 | 12% |
-| Hash Table | 9 | 7% |
+| Hash Table | 10 | 7% |
 | Bit Manipulation | 7 | 5% |
 | Recursion | 7 | 5% |
 
@@ -73,7 +73,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
-| [Counting](Topics/counting/) | 4 |
+| [Counting](Topics/counting/) | 5 |
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Database](Topics/database/) | 49 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
@@ -82,7 +82,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Graph](Topics/graph/) | 0 |
 | [Greedy](Topics/greedy/) | 2 |
-| [Hash Table](Topics/hash-table/) | 9 |
+| [Hash Table](Topics/hash-table/) | 10 |
 | [Heap](Topics/heap/) | 0 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
@@ -106,7 +106,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 6 |
 | [Stack](Topics/stack/) | 7 |
-| [String](Topics/string/) | 17 |
+| [String](Topics/string/) | 18 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 22 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
