@@ -5,8 +5,28 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-25T04:03:08.700Z",
+  "updatedAt": "2026-12-26T10:20:36.476Z",
   "problems": [
+    {
+      "frontendId": "225",
+      "title": "Implement Stack using Queues",
+      "slug": "implement-stack-using-queues",
+      "problemName": "0225-implement-stack-using-queues",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/implement-stack-using-queues/",
+      "folderPath": "0225-implement-stack-using-queues/",
+      "readmePath": "0225-implement-stack-using-queues/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0225-implement-stack-using-queues.c",
+          "path": "0225-implement-stack-using-queues/0225-implement-stack-using-queues.c",
+          "sha": "1491a05943e08554cafac989808c650934df8782",
+          "lastSyncedAt": "2026-12-26T10:20:36.476Z"
+        }
+      ]
+    },
     {
       "frontendId": "234",
       "title": "Palindrome Linked List",
