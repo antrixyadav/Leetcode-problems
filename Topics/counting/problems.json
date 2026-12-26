@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-25T04:03:25.285Z",
+  "updatedAt": "2026-12-26T14:53:44.063Z",
   "problems": [
     {
       "frontendId": "169",
@@ -64,6 +64,26 @@
           "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.c",
           "sha": "524eb45424d84e3786cae20d8337f040314f25a7",
           "lastSyncedAt": "2026-12-25T04:02:35.720Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1781",
+      "title": "Sum of Beauty of All Substrings",
+      "slug": "sum-of-beauty-of-all-substrings",
+      "problemName": "1781-sum-of-beauty-of-all-substrings",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-beauty-of-all-substrings/",
+      "folderPath": "1781-sum-of-beauty-of-all-substrings/",
+      "readmePath": "1781-sum-of-beauty-of-all-substrings/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "1781-sum-of-beauty-of-all-substrings.c",
+          "path": "1781-sum-of-beauty-of-all-substrings/1781-sum-of-beauty-of-all-substrings.c",
+          "sha": "678ae872b093705b41e29f6c2a3b3de4fa2c8add",
+          "lastSyncedAt": "2026-12-26T14:53:44.063Z"
         }
       ]
     },
