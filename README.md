@@ -19,17 +19,16 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 132 | 89 | 43 | 0 |
+| 134 | 90 | 44 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 4 days | 52 |
+| 3 days | 4 days | 53 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-18 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-01 | 4 |
 | 2026-12-06 | 1 |
@@ -43,18 +42,19 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-22 | 2 |
 | 2026-12-24 | 1 |
 | 2026-12-25 | 1 |
+| 2026-12-26 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Database | 49 | 37% |
-| Array | 39 | 30% |
-| Two Pointers | 22 | 17% |
-| Binary Search | 17 | 13% |
+| Array | 40 | 30% |
+| Two Pointers | 22 | 16% |
+| Binary Search | 18 | 13% |
+| String | 17 | 13% |
 | Linked List | 16 | 12% |
 | Math | 16 | 12% |
-| String | 16 | 12% |
 | Hash Table | 9 | 7% |
 | Bit Manipulation | 7 | 5% |
 | Recursion | 7 | 5% |
@@ -63,14 +63,14 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 39 |
+| [Array](Topics/array/) | 40 |
 | [Backtracking](Topics/backtracking/) | 0 |
-| [Binary Search](Topics/binary-search/) | 17 |
+| [Binary Search](Topics/binary-search/) | 18 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
-| [Bracket Sequences](Topics/bracket-sequences/) | 1 |
+| [Bracket Sequences](Topics/bracket-sequences/) | 2 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Counting](Topics/counting/) | 4 |
@@ -105,8 +105,8 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 6 |
-| [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 16 |
+| [Stack](Topics/stack/) | 7 |
+| [String](Topics/string/) | 17 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 22 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
