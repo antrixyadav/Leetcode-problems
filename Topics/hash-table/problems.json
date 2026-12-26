@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-26T14:53:44.063Z",
+  "updatedAt": "2026-12-26T14:56:28.417Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,14 @@
           "path": "1781-sum-of-beauty-of-all-substrings/1781-sum-of-beauty-of-all-substrings.c",
           "sha": "678ae872b093705b41e29f6c2a3b3de4fa2c8add",
           "lastSyncedAt": "2026-12-26T14:53:44.063Z"
+        },
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1781-sum-of-beauty-of-all-substrings.java",
+          "path": "1781-sum-of-beauty-of-all-substrings/1781-sum-of-beauty-of-all-substrings.java",
+          "sha": "031e46439d21f632c6af3a28abd45e68cc55e3e5",
+          "lastSyncedAt": "2026-12-26T14:56:28.417Z"
         }
       ]
     }
