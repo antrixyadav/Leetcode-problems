@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-25T04:03:01.016Z",
+  "updatedAt": "2026-12-27T11:35:15.995Z",
   "problems": [
     {
       "frontendId": "43",
@@ -64,6 +64,26 @@
           "path": "2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.c",
           "sha": "9f30fbc724e3fcb1fa70bb972410d45f63b41880",
           "lastSyncedAt": "2026-12-25T03:56:43.038Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "3894-traffic-signal-color/",
+      "readmePath": "3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3894-traffic-signal-color.java",
+          "path": "3894-traffic-signal-color/3894-traffic-signal-color.java",
+          "sha": "01448514a12c779016e44d3230096fc57203c73f",
+          "lastSyncedAt": "2026-12-27T11:35:15.995Z"
         }
       ]
     }
