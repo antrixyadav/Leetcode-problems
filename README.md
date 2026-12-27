@@ -19,7 +19,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 138 | 93 | 45 | 0 |
+| 140 | 93 | 47 | 0 |
 
 ## Activity
 
@@ -42,28 +42,28 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-24 | 1 |
 | 2026-12-25 | 1 |
 | 2026-12-26 | 3 |
-| 2026-12-27 | 3 |
+| 2026-12-27 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 49 | 36% |
-| Array | 42 | 30% |
-| Two Pointers | 22 | 16% |
+| Database | 49 | 35% |
+| Array | 43 | 31% |
+| Two Pointers | 23 | 16% |
 | String | 19 | 14% |
 | Binary Search | 18 | 13% |
-| Math | 17 | 12% |
-| Linked List | 16 | 12% |
+| Math | 18 | 13% |
+| Linked List | 16 | 11% |
 | Hash Table | 10 | 7% |
+| Recursion | 8 | 6% |
 | Bit Manipulation | 7 | 5% |
-| Dynamic Programming | 7 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 42 |
+| [Array](Topics/array/) | 43 |
 | [Backtracking](Topics/backtracking/) | 0 |
 | [Binary Search](Topics/binary-search/) | 18 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
@@ -87,7 +87,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 16 |
-| [Math](Topics/math/) | 17 |
+| [Math](Topics/math/) | 18 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
@@ -100,7 +100,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Queue](Topics/queue/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
-| [Recursion](Topics/recursion/) | 7 |
+| [Recursion](Topics/recursion/) | 8 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
@@ -108,6 +108,6 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Stack](Topics/stack/) | 7 |
 | [String](Topics/string/) | 19 |
 | [String Matching](Topics/string-matching/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 22 |
+| [Two Pointers](Topics/two-pointers/) | 23 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
