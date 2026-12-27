@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-25T04:02:10.846Z",
+  "updatedAt": "2026-12-27T15:50:55.537Z",
   "problems": [
     {
       "frontendId": "2",
@@ -44,6 +44,26 @@
           "path": "0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.c",
           "sha": "686cc03f078b8012db64ee7c4ad7d0e85442eca7",
           "lastSyncedAt": "2026-12-25T03:57:07.226Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "50",
+      "title": "Pow(x, n)",
+      "slug": "powx-n",
+      "problemName": "0050-powx-n",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
+      "folderPath": "0050-powx-n/",
+      "readmePath": "0050-powx-n/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0050-powx-n.java",
+          "path": "0050-powx-n/0050-powx-n.java",
+          "sha": "a8062a8b233039eae11f5ae49a52f68c94bc2986",
+          "lastSyncedAt": "2026-12-27T15:50:55.537Z"
         }
       ]
     },
