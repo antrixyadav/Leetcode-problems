@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-25T03:59:59.819Z",
+  "updatedAt": "2026-12-27T11:27:29.408Z",
   "problems": [
     {
       "frontendId": "70",
@@ -24,6 +24,26 @@
           "path": "0070-climbing-stairs/0070-climbing-stairs.c",
           "sha": "a40ce032cc43922b8efc6ecbddfb20367c11340a",
           "lastSyncedAt": "2026-12-25T03:58:28.029Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "119",
+      "title": "Pascal's Triangle II",
+      "slug": "pascals-triangle-ii",
+      "problemName": "0119-pascals-triangle-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/pascals-triangle-ii/",
+      "folderPath": "0119-pascals-triangle-ii/",
+      "readmePath": "0119-pascals-triangle-ii/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0119-pascals-triangle-ii.c",
+          "path": "0119-pascals-triangle-ii/0119-pascals-triangle-ii.c",
+          "sha": "dfa1fba06d7350236bbcd4cd066df68eb238add5",
+          "lastSyncedAt": "2026-12-27T11:27:29.408Z"
         }
       ]
     },
