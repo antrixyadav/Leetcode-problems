@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-25T04:03:43.718Z",
+  "updatedAt": "2026-12-27T11:35:15.995Z",
   "problems": [
     {
       "frontendId": "2",
@@ -324,6 +324,26 @@
           "path": "1903-largest-odd-number-in-string/1903-largest-odd-number-in-string.c",
           "sha": "49d5898e16b4155e78035ae2fc473d0d7f530000",
           "lastSyncedAt": "2026-12-25T03:54:25.226Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "3894-traffic-signal-color/",
+      "readmePath": "3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3894-traffic-signal-color.java",
+          "path": "3894-traffic-signal-color/3894-traffic-signal-color.java",
+          "sha": "01448514a12c779016e44d3230096fc57203c73f",
+          "lastSyncedAt": "2026-12-27T11:35:15.995Z"
         }
       ]
     }
