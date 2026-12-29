@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-29T10:57:42.660Z",
+  "updatedAt": "2026-12-29T10:58:26.679Z",
   "problems": [
     {
       "frontendId": "3",
@@ -64,6 +64,26 @@
           "path": "0008-string-to-integer-atoi/0008-string-to-integer-atoi.c",
           "sha": "50c056c685604b08720b319c26f96986ce395422",
           "lastSyncedAt": "2026-12-25T04:02:19.961Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "12",
+      "title": "Integer to Roman",
+      "slug": "integer-to-roman",
+      "problemName": "0012-integer-to-roman",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/integer-to-roman/",
+      "folderPath": "0012-integer-to-roman/",
+      "readmePath": "0012-integer-to-roman/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0012-integer-to-roman.c",
+          "path": "0012-integer-to-roman/0012-integer-to-roman.c",
+          "sha": "471424ab34cc5b483fee4c7d4bad1580ffaa6c23",
+          "lastSyncedAt": "2026-12-29T10:58:26.679Z"
         }
       ]
     },
