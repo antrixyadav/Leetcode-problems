@@ -19,18 +19,16 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 140 | 93 | 47 | 0 |
+| 142 | 93 | 49 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 4 days | 54 |
+| 6 days | 6 days | 56 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-01 | 4 |
-| 2026-12-06 | 1 |
 | 2026-12-11 | 2 |
 | 2026-12-13 | 4 |
 | 2026-12-14 | 3 |
@@ -43,15 +41,17 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-25 | 1 |
 | 2026-12-26 | 3 |
 | 2026-12-27 | 5 |
+| 2026-12-28 | 1 |
+| 2026-12-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Database | 49 | 35% |
-| Array | 43 | 31% |
+| Array | 44 | 31% |
 | Two Pointers | 23 | 16% |
-| String | 19 | 14% |
+| String | 20 | 14% |
 | Binary Search | 18 | 13% |
 | Math | 18 | 13% |
 | Linked List | 16 | 11% |
@@ -63,7 +63,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 43 |
+| [Array](Topics/array/) | 44 |
 | [Backtracking](Topics/backtracking/) | 0 |
 | [Binary Search](Topics/binary-search/) | 18 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
@@ -94,7 +94,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 2 |
-| [Prefix Sum](Topics/prefix-sum/) | 3 |
+| [Prefix Sum](Topics/prefix-sum/) | 4 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 1 |
@@ -106,7 +106,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 6 |
 | [Stack](Topics/stack/) | 7 |
-| [String](Topics/string/) | 19 |
+| [String](Topics/string/) | 20 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 23 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
