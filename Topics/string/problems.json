@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-29T10:56:41.802Z",
+  "updatedAt": "2026-12-29T10:56:53.817Z",
   "problems": [
+    {
+      "frontendId": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "problemName": "0003-longest-substring-without-repeating-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+      "folderPath": "0003-longest-substring-without-repeating-characters/",
+      "readmePath": "0003-longest-substring-without-repeating-characters/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0003-longest-substring-without-repeating-characters.c",
+          "path": "0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.c",
+          "sha": "a10824196625a29ab2d3756de3c71744ef6dc0c5",
+          "lastSyncedAt": "2026-12-29T10:56:53.817Z"
+        }
+      ]
+    },
     {
       "frontendId": "6",
       "title": "Zigzag Conversion",
