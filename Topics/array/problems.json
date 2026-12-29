@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T10:58:10.811Z",
+  "updatedAt": "2026-12-29T10:58:37.237Z",
   "problems": [
     {
       "frontendId": "1",
@@ -424,6 +424,26 @@
           "path": "0164-maximum-gap/0164-maximum-gap.c",
           "sha": "3b26dd1d78cfcfbd443afcdd1cdb6fba3eee5238",
           "lastSyncedAt": "2026-12-25T03:55:27.161Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "167",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "problemName": "0167-two-sum-ii-input-array-is-sorted",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "folderPath": "0167-two-sum-ii-input-array-is-sorted/",
+      "readmePath": "0167-two-sum-ii-input-array-is-sorted/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0167-two-sum-ii-input-array-is-sorted.c",
+          "path": "0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.c",
+          "sha": "6acf63bd95e48be0d19f8fb6f54b86a75a8af3f9",
+          "lastSyncedAt": "2026-12-29T10:58:37.237Z"
         }
       ]
     },
