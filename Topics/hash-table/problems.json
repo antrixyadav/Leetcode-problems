@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-29T11:03:05.518Z",
+  "updatedAt": "2026-12-30T07:05:14.676Z",
   "problems": [
     {
       "frontendId": "1",
@@ -272,6 +272,26 @@
           "path": "1781-sum-of-beauty-of-all-substrings/1781-sum-of-beauty-of-all-substrings.java",
           "sha": "031e46439d21f632c6af3a28abd45e68cc55e3e5",
           "lastSyncedAt": "2026-12-29T10:57:35.389Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2053",
+      "title": "Kth Distinct String in an Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "problemName": "2053-kth-distinct-string-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+      "folderPath": "2053-kth-distinct-string-in-an-array/",
+      "readmePath": "2053-kth-distinct-string-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2053-kth-distinct-string-in-an-array.java",
+          "path": "2053-kth-distinct-string-in-an-array/2053-kth-distinct-string-in-an-array.java",
+          "sha": "7a56efc648e89d8aec00577883f0d33fe2f315e6",
+          "lastSyncedAt": "2026-12-30T07:05:14.676Z"
         }
       ]
     }
