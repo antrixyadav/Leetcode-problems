@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T04:51:06.993Z",
+  "updatedAt": "2027-01-01T04:51:21.946Z",
   "problems": [
     {
       "frontendId": "1",
@@ -744,6 +744,26 @@
           "path": "0875-koko-eating-bananas/0875-koko-eating-bananas.c",
           "sha": "e5ac2a59468d50303fcf6546f44340b5346eb3c9",
           "lastSyncedAt": "2026-12-29T10:59:20.447Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1207",
+      "title": "Unique Number of Occurrences",
+      "slug": "unique-number-of-occurrences",
+      "problemName": "1207-unique-number-of-occurrences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-number-of-occurrences/",
+      "folderPath": "1207-unique-number-of-occurrences/",
+      "readmePath": "1207-unique-number-of-occurrences/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1207-unique-number-of-occurrences.java",
+          "path": "1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.java",
+          "sha": "af54e7d59f703407d13fb8a20077fb8e6027a5df",
+          "lastSyncedAt": "2027-01-01T04:51:21.946Z"
         }
       ]
     },
