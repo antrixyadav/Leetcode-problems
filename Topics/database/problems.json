@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2027-01-01T05:04:02.082Z",
+  "updatedAt": "2027-01-01T05:04:05.140Z",
   "problems": [
     {
       "frontendId": "175",
@@ -703,7 +703,7 @@
           "filename": "1407-top-travellers.sql",
           "path": "1407-top-travellers/1407-top-travellers.sql",
           "sha": "3a73b59de8b9d56bebc706a9fc8bfb6a43f08a8b",
-          "lastSyncedAt": "2026-12-25T04:04:24.474Z"
+          "lastSyncedAt": "2027-01-01T05:04:05.140Z"
         }
       ]
     },
