@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T04:52:39.563Z",
+  "updatedAt": "2027-01-01T04:52:59.011Z",
   "problems": [
     {
       "frontendId": "1",
@@ -443,7 +443,7 @@
           "filename": "0167-two-sum-ii-input-array-is-sorted.c",
           "path": "0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.c",
           "sha": "6acf63bd95e48be0d19f8fb6f54b86a75a8af3f9",
-          "lastSyncedAt": "2026-12-29T10:58:37.237Z"
+          "lastSyncedAt": "2027-01-01T04:52:59.011Z"
         }
       ]
     },
