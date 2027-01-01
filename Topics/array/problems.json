@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T07:05:14.676Z",
+  "updatedAt": "2027-01-01T04:51:06.993Z",
   "problems": [
     {
       "frontendId": "1",
@@ -883,7 +883,7 @@
           "filename": "2053-kth-distinct-string-in-an-array.java",
           "path": "2053-kth-distinct-string-in-an-array/2053-kth-distinct-string-in-an-array.java",
           "sha": "7a56efc648e89d8aec00577883f0d33fe2f315e6",
-          "lastSyncedAt": "2026-12-30T07:05:14.676Z"
+          "lastSyncedAt": "2027-01-01T04:51:06.993Z"
         }
       ]
     },
