@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2027-01-01T04:53:42.236Z",
+  "updatedAt": "2027-01-01T04:53:48.581Z",
   "problems": [
     {
       "frontendId": "33",
@@ -383,7 +383,7 @@
           "filename": "1283-find-the-smallest-divisor-given-a-threshold.c",
           "path": "1283-find-the-smallest-divisor-given-a-threshold/1283-find-the-smallest-divisor-given-a-threshold.c",
           "sha": "a3974f379116a1cff1b8ed21cdfeb2749499b49b",
-          "lastSyncedAt": "2026-12-29T10:59:26.180Z"
+          "lastSyncedAt": "2027-01-01T04:53:48.581Z"
         }
       ]
     },
