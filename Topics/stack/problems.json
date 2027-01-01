@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-29T11:01:21.303Z",
+  "updatedAt": "2027-01-01T04:52:17.344Z",
   "problems": [
     {
       "frontendId": "225",
@@ -83,7 +83,7 @@
           "filename": "1021-remove-outermost-parentheses.c",
           "path": "1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.c",
           "sha": "cb59b03efdd69a0adbf8123fb173a6fd72dcb448",
-          "lastSyncedAt": "2026-12-29T10:57:42.660Z"
+          "lastSyncedAt": "2027-01-01T04:52:17.344Z"
         }
       ]
     },
