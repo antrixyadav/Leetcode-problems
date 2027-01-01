@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2027-01-01T04:56:13.666Z",
+  "updatedAt": "2027-01-01T04:56:48.181Z",
   "problems": [
     {
       "frontendId": "33",
@@ -283,7 +283,7 @@
           "filename": "0374-guess-number-higher-or-lower.c",
           "path": "0374-guess-number-higher-or-lower/0374-guess-number-higher-or-lower.c",
           "sha": "73f87a0abd9ca18bb1f0c8f812a941613324ba72",
-          "lastSyncedAt": "2026-12-29T11:02:30.505Z"
+          "lastSyncedAt": "2027-01-01T04:56:48.181Z"
         }
       ]
     },
