@@ -5,8 +5,28 @@
     "name": "Interactive",
     "tagId": "61059"
   },
-  "updatedAt": "2026-12-29T11:02:30.505Z",
+  "updatedAt": "2027-01-01T04:49:06.146Z",
   "problems": [
+    {
+      "frontendId": "278",
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "problemName": "0278-first-bad-version",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-bad-version/",
+      "folderPath": "0278-first-bad-version/",
+      "readmePath": "0278-first-bad-version/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0278-first-bad-version.java",
+          "path": "0278-first-bad-version/0278-first-bad-version.java",
+          "sha": "a7da1bf07f87ead795b0319217c5bd4b621528ee",
+          "lastSyncedAt": "2027-01-01T04:49:06.146Z"
+        }
+      ]
+    },
     {
       "frontendId": "374",
       "title": "Guess Number Higher or Lower",
