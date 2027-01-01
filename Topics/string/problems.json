@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2027-01-01T04:54:14.284Z",
+  "updatedAt": "2027-01-01T04:54:22.086Z",
   "problems": [
     {
       "frontendId": "3",
@@ -363,7 +363,7 @@
           "filename": "1614-maximum-nesting-depth-of-the-parentheses.c",
           "path": "1614-maximum-nesting-depth-of-the-parentheses/1614-maximum-nesting-depth-of-the-parentheses.c",
           "sha": "bf9406ae97d2d46092ab4ccdd139267a2e816da2",
-          "lastSyncedAt": "2026-12-29T11:00:00.614Z"
+          "lastSyncedAt": "2027-01-01T04:54:22.086Z"
         }
       ]
     },
