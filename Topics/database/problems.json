@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2027-01-01T04:59:02.854Z",
+  "updatedAt": "2027-01-01T04:59:06.217Z",
   "problems": [
     {
       "frontendId": "175",
@@ -923,7 +923,7 @@
           "filename": "1789-primary-department-for-each-employee.sql",
           "path": "1789-primary-department-for-each-employee/1789-primary-department-for-each-employee.sql",
           "sha": "7059ca8282fb252a85f78d34c113222ebedd11bd",
-          "lastSyncedAt": "2026-12-25T03:59:20.454Z"
+          "lastSyncedAt": "2027-01-01T04:59:06.217Z"
         }
       ]
     },
