@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-25T04:05:06.049Z",
+  "updatedAt": "2027-01-01T04:50:50.201Z",
   "problems": [
     {
       "frontendId": "175",
@@ -144,6 +144,26 @@
           "path": "0183-customers-who-never-order/0183-customers-who-never-order.sql",
           "sha": "9ce49295830e8156bedf231699773110d63ad894",
           "lastSyncedAt": "2026-12-25T04:04:21.808Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "185",
+      "title": "Department Top Three Salaries",
+      "slug": "department-top-three-salaries",
+      "problemName": "0185-department-top-three-salaries",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/department-top-three-salaries/",
+      "folderPath": "0185-department-top-three-salaries/",
+      "readmePath": "0185-department-top-three-salaries/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0185-department-top-three-salaries.sql",
+          "path": "0185-department-top-three-salaries/0185-department-top-three-salaries.sql",
+          "sha": "45c9a2ceb5f1528e725ccf2867d2d830056015f8",
+          "lastSyncedAt": "2027-01-01T04:50:50.201Z"
         }
       ]
     },
