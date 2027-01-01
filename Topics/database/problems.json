@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2027-01-01T05:01:23.324Z",
+  "updatedAt": "2027-01-01T05:01:26.825Z",
   "problems": [
     {
       "frontendId": "175",
@@ -803,7 +803,7 @@
           "filename": "1633-percentage-of-users-attended-a-contest.sql",
           "path": "1633-percentage-of-users-attended-a-contest/1633-percentage-of-users-attended-a-contest.sql",
           "sha": "6982ec3e5711abd040d58497e0662d5cc620c3b4",
-          "lastSyncedAt": "2026-12-25T04:01:54.808Z"
+          "lastSyncedAt": "2027-01-01T05:01:26.825Z"
         }
       ]
     },
