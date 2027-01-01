@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2027-01-01T05:04:32.587Z",
+  "updatedAt": "2027-01-01T05:04:35.591Z",
   "problems": [
     {
       "frontendId": "175",
@@ -243,7 +243,7 @@
           "filename": "0570-managers-with-at-least-5-direct-reports.sql",
           "path": "0570-managers-with-at-least-5-direct-reports/0570-managers-with-at-least-5-direct-reports.sql",
           "sha": "cb1d6c3ea016e7d5a9bf25dc2585c9c497560e20",
-          "lastSyncedAt": "2026-12-25T04:04:54.066Z"
+          "lastSyncedAt": "2027-01-01T05:04:35.591Z"
         }
       ]
     },
