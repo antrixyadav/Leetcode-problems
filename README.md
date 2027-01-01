@@ -19,7 +19,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 153 | 98 | 54 | 1 |
+| 154 | 98 | 55 | 1 |
 
 ## Activity
 
@@ -42,14 +42,14 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-29 | 2 |
 | 2026-12-30 | 2 |
 | 2026-12-31 | 2 |
-| 2027-01-01 | 1 |
+| 2027-01-01 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 50 | 33% |
-| Array | 48 | 31% |
+| Database | 50 | 32% |
+| Array | 49 | 32% |
 | Two Pointers | 24 | 16% |
 | String | 23 | 15% |
 | Binary Search | 20 | 13% |
@@ -57,13 +57,13 @@ All solutions submitted here are tested and accepted on LeetCode.
 | Linked List | 16 | 10% |
 | Hash Table | 15 | 10% |
 | Recursion | 9 | 6% |
-| Bit Manipulation | 7 | 5% |
+| Dynamic Programming | 8 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 48 |
+| [Array](Topics/array/) | 49 |
 | [Backtracking](Topics/backtracking/) | 0 |
 | [Binary Search](Topics/binary-search/) | 20 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
@@ -77,8 +77,8 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Database](Topics/database/) | 50 |
 | [Design](Topics/design/) | 1 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 7 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 8 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Graph Theory](Topics/graph/) | 1 |
