@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2027-01-01T05:03:40.451Z",
+  "updatedAt": "2027-01-01T05:03:43.329Z",
   "problems": [
     {
       "frontendId": "175",
@@ -303,7 +303,7 @@
           "filename": "0586-customer-placing-the-largest-number-of-orders.sql",
           "path": "0586-customer-placing-the-largest-number-of-orders/0586-customer-placing-the-largest-number-of-orders.sql",
           "sha": "5bc63e6dc22e98df48c647bb054243f19058e59f",
-          "lastSyncedAt": "2026-12-25T04:04:03.586Z"
+          "lastSyncedAt": "2027-01-01T05:03:43.329Z"
         }
       ]
     },
