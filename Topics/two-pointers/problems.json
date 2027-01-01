@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2027-01-01T05:00:42.983Z",
+  "updatedAt": "2027-01-01T05:00:47.828Z",
   "problems": [
     {
       "frontendId": "11",
@@ -463,7 +463,7 @@
           "filename": "2130-maximum-twin-sum-of-a-linked-list.c",
           "path": "2130-maximum-twin-sum-of-a-linked-list/2130-maximum-twin-sum-of-a-linked-list.c",
           "sha": "de91a4fdda709736a358b7598f7365bab176159e",
-          "lastSyncedAt": "2026-12-25T04:01:18.043Z"
+          "lastSyncedAt": "2027-01-01T05:00:47.828Z"
         }
       ]
     },
