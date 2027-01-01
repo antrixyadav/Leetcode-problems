@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T04:58:53.322Z",
+  "updatedAt": "2027-01-01T04:58:56.184Z",
   "problems": [
     {
       "frontendId": "1",
@@ -223,7 +223,7 @@
           "filename": "0081-search-in-rotated-sorted-array-ii.c",
           "path": "0081-search-in-rotated-sorted-array-ii/0081-search-in-rotated-sorted-array-ii.c",
           "sha": "58b952dc18e0688d9f3059013dd219170af26cc5",
-          "lastSyncedAt": "2026-12-25T03:59:08.266Z"
+          "lastSyncedAt": "2027-01-01T04:58:56.184Z"
         }
       ]
     },
