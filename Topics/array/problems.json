@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T04:57:58.139Z",
+  "updatedAt": "2027-01-01T04:58:27.940Z",
   "problems": [
     {
       "frontendId": "1",
@@ -383,7 +383,7 @@
           "filename": "0153-find-minimum-in-rotated-sorted-array.c",
           "path": "0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.c",
           "sha": "316d6a05a922594040616661801f99faaabe4b99",
-          "lastSyncedAt": "2026-12-25T03:58:37.009Z"
+          "lastSyncedAt": "2027-01-01T04:58:27.940Z"
         }
       ]
     },
