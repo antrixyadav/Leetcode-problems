@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2027-01-01T05:03:37.912Z",
+  "updatedAt": "2027-01-01T05:03:40.451Z",
   "problems": [
     {
       "frontendId": "175",
@@ -663,7 +663,7 @@
           "filename": "1327-list-the-products-ordered-in-a-period.sql",
           "path": "1327-list-the-products-ordered-in-a-period/1327-list-the-products-ordered-in-a-period.sql",
           "sha": "534420dd4e1ad8e53869375e707e4d4eca9ff839",
-          "lastSyncedAt": "2026-12-25T04:04:00.564Z"
+          "lastSyncedAt": "2027-01-01T05:03:40.451Z"
         }
       ]
     },
