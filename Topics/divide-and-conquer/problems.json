@@ -5,8 +5,28 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2027-01-01T04:57:23.008Z",
+  "updatedAt": "2027-01-01T05:17:07.079Z",
   "problems": [
+    {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "problemName": "0053-maximum-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+      "folderPath": "0053-maximum-subarray/",
+      "readmePath": "0053-maximum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0053-maximum-subarray.java",
+          "path": "0053-maximum-subarray/0053-maximum-subarray.java",
+          "sha": "e6b7aca25d3f55347bb2c6633dcbc48a76da457f",
+          "lastSyncedAt": "2027-01-01T05:17:07.079Z"
+        }
+      ]
+    },
     {
       "frontendId": "169",
       "title": "Majority Element",
