@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2027-01-01T04:56:28.648Z",
+  "updatedAt": "2027-01-01T04:56:35.904Z",
   "problems": [
     {
       "frontendId": "11",
@@ -143,7 +143,7 @@
           "filename": "0075-sort-colors.c",
           "path": "0075-sort-colors/0075-sort-colors.c",
           "sha": "2d2f23b3ae985f93cc39e67cfb39c809094905a2",
-          "lastSyncedAt": "2026-12-29T11:02:19.414Z"
+          "lastSyncedAt": "2027-01-01T04:56:35.904Z"
         }
       ]
     },
