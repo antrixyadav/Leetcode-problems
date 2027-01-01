@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2027-01-01T04:58:44.434Z",
+  "updatedAt": "2027-01-01T04:59:02.854Z",
   "problems": [
     {
       "frontendId": "175",
@@ -603,7 +603,7 @@
           "filename": "1164-product-price-at-a-given-date.sql",
           "path": "1164-product-price-at-a-given-date/1164-product-price-at-a-given-date.sql",
           "sha": "e26838d8f1989a3a09553567f57409cc223e6b28",
-          "lastSyncedAt": "2026-12-25T03:59:17.587Z"
+          "lastSyncedAt": "2027-01-01T04:59:02.854Z"
         }
       ]
     },
