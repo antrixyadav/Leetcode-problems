@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T04:57:50.461Z",
+  "updatedAt": "2027-01-01T04:57:58.139Z",
   "problems": [
     {
       "frontendId": "1",
@@ -583,7 +583,7 @@
           "filename": "0283-move-zeroes.c",
           "path": "0283-move-zeroes/0283-move-zeroes.c",
           "sha": "d3e3f3d481f5eca4d8cd13e13ea11fa3d6b25539",
-          "lastSyncedAt": "2026-12-25T03:58:07.138Z"
+          "lastSyncedAt": "2027-01-01T04:57:58.139Z"
         }
       ]
     },
