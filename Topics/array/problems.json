@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T05:00:22.835Z",
+  "updatedAt": "2027-01-01T05:02:31.017Z",
   "problems": [
     {
       "frontendId": "1",
@@ -723,7 +723,7 @@
           "filename": "0817-linked-list-components.c",
           "path": "0817-linked-list-components/0817-linked-list-components.c",
           "sha": "b2fcc271bd39bb03a8de7e44c68634dc88958bb4",
-          "lastSyncedAt": "2026-12-25T04:02:53.236Z"
+          "lastSyncedAt": "2027-01-01T05:02:31.017Z"
         }
       ]
     },
