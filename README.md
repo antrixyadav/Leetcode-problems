@@ -19,7 +19,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 155 | 99 | 55 | 1 |
+| 156 | 99 | 56 | 1 |
 
 ## Activity
 
@@ -42,19 +42,19 @@ All solutions submitted here are tested and accepted on LeetCode.
 | 2026-12-30 | 2 |
 | 2026-12-31 | 2 |
 | 2027-01-01 | 2 |
-| 2027-01-02 | 1 |
+| 2027-01-02 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
+| Array | 50 | 32% |
 | Database | 50 | 32% |
-| Array | 49 | 32% |
 | String | 24 | 15% |
 | Two Pointers | 24 | 15% |
 | Binary Search | 20 | 13% |
 | Math | 20 | 13% |
-| Hash Table | 16 | 10% |
+| Hash Table | 17 | 11% |
 | Linked List | 16 | 10% |
 | Recursion | 9 | 6% |
 | Dynamic Programming | 8 | 5% |
@@ -63,7 +63,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 49 |
+| [Array](Topics/array/) | 50 |
 | [Backtracking](Topics/backtracking/) | 0 |
 | [Binary Search](Topics/binary-search/) | 20 |
 | [Binary Tree](Topics/binary-tree/) | 0 |
@@ -83,7 +83,7 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
-| [Hash Table](Topics/hash-table/) | 16 |
+| [Hash Table](Topics/hash-table/) | 17 |
 | [Heap](Topics/heap/) | 0 |
 | [Interactive](Topics/interactive/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
@@ -110,5 +110,6 @@ All solutions submitted here are tested and accepted on LeetCode.
 | [String](Topics/string/) | 24 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 24 |
+| [Union-Find](Topics/union-find/) | 1 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
